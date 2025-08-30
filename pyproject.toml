@@ -1,0 +1,25 @@
+[tool.poetry]
+name = "agents"
+version = "0.1.0"
+description = "Agentic AI practice"
+authors = ["Rick Vu Truong <rickvtruong@gmail.com>"]
+readme = "README.md"
+packages = [{include = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+langchain = "^0.3.27"
+mcp = "^1.13.1"
+langgraph = "^0.6.6"
+langchain-mcp-adapters = "^0.1.9"
+langchain-openai = "^0.3.32"
+langchain-core = "^0.3.75"
+langchain-community = "^0.3.29"
+dynaconf = "^3.2.11"
+
+[tool.poetry.scripts]
+main = "app:main"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
